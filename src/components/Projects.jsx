@@ -15,6 +15,13 @@ const Details = ({ title, items }) => (
 const Foot = ({ project }) => (
   <>
     <p className="stack"><span>Built with</span> {project.stack}</p>
+    {project.site && (
+      <p>
+        <a href={project.site} target="_blank" rel="noopener noreferrer">
+          Visit {new URL(project.site).hostname}
+        </a>
+      </p>
+    )}
     {project.link && (
       <p>
         <a href={project.link} target="_blank" rel="noopener noreferrer">
@@ -73,9 +80,9 @@ export default function Projects() {
           className="shot"
           src={btwImage}
           width="1400"
-          height="698"
+          height="788"
           loading="lazy"
-          alt="Brave the Waves home page, with pink balloon lettering and links to register, donate and see teams"
+          alt="Brave the Waves home page, with its title in pink balloon lettering over photos of paddlers and volunteers"
         />
       </article>
       <article className="feature feature--small">

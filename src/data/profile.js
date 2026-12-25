@@ -41,7 +41,7 @@ export const education = [
   },
 ]
 
-export const coursework = 'Data Science, Big Data Analytics, Machine Learning, Artificial Intelligence'
+export const coursework = 'Data Science, Big Data Analytics, Machine Learning, Probabilistic Graphical Models, Artificial Intelligence'
 
 export const skills = [
   ['Programming', 'Python, Java, Kotlin, JavaScript, TypeScript, SQL, HTML/CSS, PHP'],
@@ -50,7 +50,7 @@ export const skills = [
   ['Machine learning', 'PyTorch, scikit-learn, Spark ML, CNNs, gradient boosting, cross-validation, hyperparameter tuning (Orion), experiment tracking (Weights & Biases)'],
   ['LLMs', 'RAG, BM25 retrieval, tool calling, prompt engineering, Hugging Face Transformers'],
   ['Data', 'pandas, NumPy, Matplotlib, PySpark, Spark SQL, HDFS, MySQL, MongoDB, data cleaning, feature engineering, data visualization'],
-  ['Tools and practices', 'Git, GitHub Actions, Linux command line, Jupyter, Google Colab, Firebase, Stripe, Google Cloud Run, Twistlock, unit testing, pull request reviews, continuous delivery, Agile/Scrum'],
+  ['Tools and practices', 'Git, GitHub Actions, Linux command line, Jupyter, Google Colab, LaTeX, Firebase, Stripe, Google Cloud Run, Twistlock, unit testing, pull request reviews, continuous delivery, Agile/Scrum'],
   ['AI-assisted development', 'Claude Code, GitHub Copilot'],
   ['Spoken languages', 'French (fluent), English (fluent), Vietnamese (intermediate)'],
 ]

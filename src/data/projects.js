@@ -4,7 +4,7 @@ export const braveTheWaves = {
   summary:
     'The platform behind a charity dragon boat race in Montréal, handling registration, teams, waivers and donations. I co-developed it as one of two VPs of Tech, in a collaboration between the UdeM Dragon Boat Club and McGill’s Women’s Health Awareness Movement.',
   outcome:
-    'The 2026 race raised $17,904 for More Than a Cure, which supports underserved women with breast cancer.',
+    'The 2026 race raised $40,161 for More Than a Cure, which supports underserved women with breast cancer.',
   details: [
     'Migrated the frontend from Next.js to React with Vite, and set up a GitHub Actions pipeline for automated deployments.',
     'Redesigned registration across three divisions, with tiered, student and group pricing, a corporate registration form, and invite-code access for the competitive division.',
@@ -12,6 +12,7 @@ export const braveTheWaves = {
     'Took part in planning and developing the backend with Node.js and Express, using Mongoose and MongoDB, deployed on Google Cloud Run.',
   ],
   stack: 'JavaScript, React, Vite, Tailwind CSS, Node.js, Express, MongoDB, Firebase, Stripe, Google Cloud Run, GitHub Actions',
+  site: 'https://bravethewaves.org',
 }
 
 export const hfests = {
@@ -66,6 +67,24 @@ export const nhl = {
 }
 
 export const mlProjects = [
+  {
+    title: 'Score matching for independent component analysis',
+    context: 'Probabilistic Graphical Models course, team of 4',
+    summary:
+      'A comparison of two methods for training probabilistic models whose normalization constant cannot be computed: exact score matching (Hyvärinen, 2005) and sliced score matching with variance reduction (Song et al., 2020).',
+    results: [
+      ['About 28×', 'faster per epoch for sliced score matching with one projection than for the exact method'],
+      ['−55.58', 'validation loss for sliced score matching, close to −56.16 for the exact method'],
+    ],
+    details: [
+      'Implemented an overcomplete ICA model with 100 learned filters in PyTorch, along with both training losses, using automatic differentiation to compute the exact Hessian trace and random projections to estimate it.',
+      'Prepared 10,000 patches of 8×8 pixels from 13 natural images with mean removal and ZCA whitening, using 7,000 for training and 3,000 for validation.',
+      'Trained all models on a GPU from the same starting weights with Adam and early stopping.',
+      'Analyzed the learned filters, which included edge detectors, finding that 10 projections instead of 1 produced filters closer to those of the exact method.',
+      'Documented the derivations, experiments and results in a 6-page report and a poster.',
+    ],
+    stack: 'PyTorch, NumPy, Matplotlib, LaTeX',
+  },
   {
     title: 'Prediction and recommendation with Spark ML',
     context: 'Big Data Analytics course',
